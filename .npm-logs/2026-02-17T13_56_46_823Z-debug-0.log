@@ -1,0 +1,38 @@
+0 verbose cli /home/peter/.nvm/versions/node/v24.13.0/bin/node /home/peter/.nvm/versions/node/v24.13.0/bin/npm
+1 info using npm@11.10.0
+2 info using node@v24.13.0
+3 silly config load:file:/home/peter/.nvm/versions/node/v24.13.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/peter/gasless/dist/npm-sdk/.npmrc
+5 silly config load:file:/home/peter/.npmrc
+6 silly config load:file:/home/peter/.nvm/versions/node/v24.13.0/etc/npmrc
+7 verbose title npm pack
+8 verbose argv "pack" "--dry-run"
+9 verbose logfile logs-max:10 dir:/home/peter/gasless/.npm-logs/2026-02-17T13_56_46_823Z-
+10 verbose logfile /home/peter/gasless/.npm-logs/2026-02-17T13_56_46_823Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 notice
+14 notice 📦  @0takuc0mrade/swiftrail-sdk@0.1.1
+15 notice Tarball Contents
+16 notice 5.8kB README.md
+16 notice 525B package.json
+16 notice 430.1kB sdk_bg.wasm
+16 notice 1.0kB sdk_bg.wasm.d.ts
+16 notice 2.5kB sdk.d.ts
+16 notice 31.6kB sdk.js
+17 notice Tarball Details
+18 notice name: @0takuc0mrade/swiftrail-sdk
+19 notice version: 0.1.1
+20 notice filename: 0takuc0mrade-swiftrail-sdk-0.1.1.tgz
+21 notice package size: 181.9 kB
+22 notice unpacked size: 471.6 kB
+23 notice shasum: ffbedd0ec86f986adf105b5042807bf89e5073de
+24 notice integrity: sha512-d8CCN5k+rBn3A[...]Zn12C2Hy5a8uw==
+25 notice total files: 6
+26 notice
+27 verbose cwd /home/peter/gasless/dist/npm-sdk
+28 verbose os Linux 6.8.0-100-generic
+29 verbose node v24.13.0
+30 verbose npm  v11.10.0
+31 verbose exit 0
+32 info ok

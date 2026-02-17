@@ -1,0 +1,24 @@
+[workspace]
+resolver = "2"
+exclude = ["deps"]
+members = [
+    "contracts/payment-contract",
+    "sdk",
+]
+
+[workspace.dependencies]
+alloy-sol-types = "0.7.7"
+alloy-primitives = "0.7.7"
+
+
+[profile.release]
+codegen-units = 1
+strip = true
+lto = true
+panic = "abort"
+opt-level = "z"
+
+[patch.crates-io]
+ruint = { path = "deps/ruint" }
+
+

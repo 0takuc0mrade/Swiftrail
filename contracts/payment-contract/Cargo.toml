@@ -1,0 +1,16 @@
+[package]
+name = "payment-contract"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+stylus-sdk = { path = "../../deps/stylus-sdk/stylus-sdk" }
+alloy-sol-types = { workspace = true }
+alloy-primitives = { workspace = true }
+mini-alloc = "0.4.2"
+
+[features]
+export-abi = ["stylus-sdk/export-abi"]
+
+[lib]
+crate-type = ["lib", "cdylib"]

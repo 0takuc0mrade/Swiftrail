@@ -1,0 +1,30 @@
+{
+  "name": "@0takuc0mrade/swiftrail-sdk",
+  "version": "0.1.1",
+  "description": "SwiftRail gasless checkout SDK for Arbitrum",
+  "license": "MIT",
+  "type": "module",
+  "main": "sdk.js",
+  "module": "sdk.js",
+  "types": "sdk.d.ts",
+  "files": [
+    "sdk.js",
+    "sdk.d.ts",
+    "sdk_bg.wasm",
+    "sdk_bg.wasm.d.ts",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./sdk.d.ts",
+      "import": "./sdk.js"
+    }
+  },
+  "keywords": [
+    "arbitrum",
+    "gasless",
+    "checkout",
+    "usdc",
+    "sdk"
+  ]
+}

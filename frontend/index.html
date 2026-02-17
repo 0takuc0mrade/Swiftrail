@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftRail Checkout</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="page">
+        <header class="page-head card">
+            <a href="#" class="back-link" aria-label="Go back">&larr; Back</a>
+         <div class="head-copy">
+                <p class="eyebrow">SwiftRail Commerce</p>
+                <h1>SwiftRail Merchant Checkout</h1>
+                <p class="lede">Checkout-first interface with SwiftRail gasless settlement and transparent fee intelligence.</p>
+            </div>
+        </header>
+
+        <main id="main-content" class="checkout-shell">
+            <section class="card cart-card" aria-labelledby="cart-title">
+                <div class="cart-topbar">
+                    <h2 id="cart-title">Shopping Cart</h2>
+                    <a href="#" class="continue-link">Continue shopping &gt;</a>
+                </div>
+
+                <div class="cart-table" role="table" aria-label="Cart products">
+                    <div class="cart-row cart-header" role="row">
+                        <span>Product</span>
+                        <span>Size</span>
+                        <span>Quantity</span>
+                        <span>Total Price</span>
+                        <span class="sr-only">Action</span>
+                    </div>
+
+                    <article class="cart-row product-row" role="row">
+                        <div class="cart-product">
+                            <span class="product-art" aria-hidden="true">CP</span>
+                            <div>
+                                <p class="product-name">Premium Coffee Pack</p>
+                                <p class="product-sub">Digital</p>
+                            </div>
+                        </div>
+                        <div class="cart-cell cart-size">
+                            <span class="cell-label">Size</span>
+                            <span class="chip">3L</span>
+                        </div>
+                        <div class="cart-cell cart-qty">
+                            <span class="cell-label">Quantity</span>
+                            <div class="qty-pill" aria-hidden="true">
+                                <span>-</span>
+                                <span>1</span>
+                                <span>+</span>
+                            </div>
+                        </div>
+                        <div class="cart-cell cart-price">
+                            <span class="cell-label">Total Price</span>
+                            <strong>5.00 USDC</strong>
+                        </div>
+                        <div class="cart-cell cart-action">
+                            <button type="button" class="btn buy-btn" data-name="Premium Coffee Pack" data-amount="5000000">Pay with SwiftRail</button>
+                        </div>
+                    </article>
+
+                    <article class="cart-row product-row" role="row">
+                        <div class="cart-product">
+                            <span class="product-art" aria-hidden="true">TS</span>
+                            <div>
+                                <p class="product-name">Creator T-Shirt</p>
+                                <p class="product-sub">Merch</p>
+                            </div>
+                        </div>
+                        <div class="cart-cell cart-size">
+                            <span class="cell-label">Size</span>
+                            <span class="chip">3L</span>
+                        </div>
+                        <div class="cart-cell cart-qty">
+                            <span class="cell-label">Quantity</span>
+                            <div class="qty-pill" aria-hidden="true">
+                                <span>-</span>
+                                <span>1</span>
+                                <span>+</span>
+                            </div>
+                        </div>
+                        <div class="cart-cell cart-price">
+                            <span class="cell-label">Total Price</span>
+                            <strong>20.00 USDC</strong>
+                        </div>
+                        <div class="cart-cell cart-action">
+                            <button type="button" class="btn buy-btn" data-name="Creator T-Shirt" data-amount="20000000">Pay with SwiftRail</button>
+                        </div>
+                    </article>
+
+                    <article class="cart-row product-row" role="row">
+                        <div class="cart-product">
+                            <span class="product-art" aria-hidden="true">SP</span>
+                            <div>
+                                <p class="product-name">SaaS Pro Plan</p>
+                                <p class="product-sub">Software</p>
+                            </div>
+                        </div>
+                        <div class="cart-cell cart-size">
+                            <span class="cell-label">Size</span>
+                            <span class="chip">2L</span>
+                        </div>
+                        <div class="cart-cell cart-qty">
+                            <span class="cell-label">Quantity</span>
+                            <div class="qty-pill" aria-hidden="true">
+                                <span>-</span>
+                                <span>1</span>
+                                <span>+</span>
+                            </div>
+                        </div>
+                        <div class="cart-cell cart-price">
+                            <span class="cell-label">Total Price</span>
+                            <strong>49.00 USDC</strong>
+                        </div>
+                        <div class="cart-cell cart-action">
+                            <button type="button" class="btn buy-btn" data-name="SaaS Pro Plan" data-amount="49000000">Pay with SwiftRail</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="cart-summary" aria-label="Order totals">
+                    <p><span>Subtotal:</span> <strong>74.00 USDC</strong></p>
+                    <p><span>Network Fee:</span> <strong>Dynamic Quote</strong></p>
+                    <p class="cart-total"><span>Total:</span> <strong>Quoted in checkout</strong></p>
+                </div>
+            </section>
+
+            <aside class="card payment-card" aria-labelledby="payment-title">
+                <h2 id="payment-title">Payment</h2>
+                <p class="panel-help">Choose an item from the cart and confirm in the secure gasless modal.</p>
+
+                <div class="payment-methods" role="group" aria-label="Payment Method">
+                    <p class="section-label">Payment Method</p>
+                    <label class="method-line">
+                        <input type="radio" name="method" checked>
+                        <span>SwiftRail Gasless USDC (Arbitrum)</span>
+                    </label>
+                    <label class="method-line">
+                        <input type="radio" name="method">
+                        <span>Card (simulated)</span>
+                    </label>
+                </div>
+
+                <div class="wallet-panel">
+                    <button id="connect-btn" type="button" class="btn primary">Connect Wallet</button>
+                    <div id="wallet-info" class="wallet-chip hidden" aria-live="polite">
+                        <span id="user-address"></span>
+                    </div>
+                </div>
+
+                <div class="payment-fields" aria-hidden="true">
+                    <label>
+                        <span>Name On Card</span>
+                        <input type="text" placeholder="Enter name on card" disabled>
+                    </label>
+                    <label>
+                        <span>Card Number</span>
+                        <input type="text" placeholder="Enter card number" disabled>
+                    </label>
+                    <div class="field-row">
+                        <label>
+                            <span>Expiration Date</span>
+                            <input type="text" placeholder="MM/YY" disabled>
+                        </label>
+                        <label>
+                            <span>CVV</span>
+                            <input type="text" placeholder="CVV" disabled>
+                        </label>
+                    </div>
+                </div>
+
+                <p class="panel-note">Checkout action happens per selected product. The confirmation modal shows final fee and merchant net.</p>
+            </aside>
+        </main>
+
+        <section class="utility-grid" aria-label="Merchant utility panels">
+            <section class="config-card utility-card" aria-labelledby="config-title">
+                <div class="utility-head">
+                    <h2 id="config-title">Runtime Config</h2>
+                    <button id="save-config-btn" type="button" class="btn secondary">Save Config</button>
+                </div>
+                <div class="config-grid">
+                    <label for="cfg-relayer">
+                        <span>Relayer URL</span>
+                        <input id="cfg-relayer" placeholder="http://127.0.0.1:3000">
+                    </label>
+                    <label for="cfg-contract">
+                        <span>Payment Contract</span>
+                        <input id="cfg-contract" placeholder="0x...">
+                    </label>
+                    <label for="cfg-usdc">
+                        <span>USDC Address</span>
+                        <input id="cfg-usdc" placeholder="0x...">
+                    </label>
+                    <label for="cfg-merchant">
+                        <span>Merchant Address</span>
+                        <input id="cfg-merchant" placeholder="0x...">
+                    </label>
+                    <label for="cfg-bank">
+                        <span>Bank Account Hint</span>
+                        <input id="cfg-bank" placeholder="US-0000">
+                    </label>
+                </div>
+            </section>
+
+            <section class="card utility-card dashboard-card" aria-labelledby="dashboard-title">
+                <div class="utility-head">
+                    <h2 id="dashboard-title">Fiat Settlement Dashboard</h2>
+                    <button id="refresh-dashboard-btn" type="button" class="btn secondary">Refresh</button>
+                </div>
+
+                <div class="metrics-grid">
+                    <div class="metric">
+                        <p class="metric-label">Gross Sales</p>
+                        <p id="metric-gross" class="metric-value">0.00 USDC</p>
+                    </div>
+                    <div class="metric">
+                        <p class="metric-label">Relayer Fees</p>
+                        <p id="metric-fees" class="metric-value">0.00 USDC</p>
+                    </div>
+                    <div class="metric">
+                        <p class="metric-label">Net Settled</p>
+                        <p id="metric-net" class="metric-value">0.00 USDC</p>
+                    </div>
+                    <div class="metric">
+                        <p class="metric-label">Available Cashout</p>
+                        <p id="metric-available" class="metric-value">0.00 USDC</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-actions">
+                    <button id="cashout-btn" type="button" class="btn primary">Cash Out To Bank (Simulated)</button>
+                </div>
+
+                <h3>Recent Settlements</h3>
+                <div id="settlement-list" class="list-empty">No settlements yet.</div>
+
+                <h3>Recent Cashouts</h3>
+                <div id="cashout-list" class="list-empty">No cashouts yet.</div>
+            </section>
+        </section>
+
+        <section id="status-log" class="log-card utility-card">
+            <h3>Transaction Log</h3>
+            <pre id="log-output" role="log" aria-live="polite" aria-atomic="false"></pre>
+        </section>
+    </div>
+
+    <div id="checkout-modal" class="modal hidden" aria-hidden="true">
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="checkout-title" aria-describedby="checkout-item">
+            <h2 id="checkout-title">Checkout</h2>
+            <p id="checkout-item" class="checkout-item">-</p>
+            <div class="checkout-rows">
+                <div class="checkout-row">
+                    <span>Customer Pays</span>
+                    <strong id="checkout-gross">0.00 USDC</strong>
+                </div>
+                <div class="checkout-row">
+                    <span>Intelligent Fee</span>
+                    <strong id="checkout-fee">0.00 USDC</strong>
+                </div>
+                <div class="checkout-row total">
+                    <span>Merchant Receives</span>
+                    <strong id="checkout-net">0.00 USDC</strong>
+                </div>
+                <p id="checkout-fee-note" class="fee-note"></p>
+            </div>
+            <div class="modal-actions">
+                <button id="cancel-checkout-btn" type="button" class="btn secondary">Cancel</button>
+                        <button id="confirm-checkout-btn" type="button" class="btn primary">Confirm SwiftRail Payment</button>
+            </div>
+            <p class="modal-footnote">Customer signs once. SwiftRail relayer pays gas on Arbitrum.</p>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

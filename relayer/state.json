@@ -1,0 +1,39 @@
+{
+  "settlements": [
+    {
+      "id": "874892a5-b847-4def-b562-1a3993c1393b",
+      "merchant": "0xac5ab2dd4cc9dc9262ef9720a151b83cd19afdeb",
+      "customer": "0x0ad2cc154f06a44eadb0075c01e1162e0e00ae66",
+      "gross_amount": "0x4c4b40",
+      "fee_amount": "0x53fc",
+      "net_amount": "0x4bf744",
+      "fee_bps": 43,
+      "payment_tx_hash": "0x0692efa1020c7918822f681a85f88d6442d9e1f5323570c61552641418fa3254",
+      "settlement_tx_hash": "0xed84a3b27af18714864596a4391c7ea4831e4cc6b43bfaa635e78c2c680aa951",
+      "created_at": 1771333448,
+      "fee_model_notes": [
+        "Base fee: 0.28%",
+        "Small-ticket surcharge (+0.20%)",
+        "Low congestion discount (-0.05%)"
+      ]
+    },
+    {
+      "id": "1e39a286-b9d6-4f94-9c7f-0efaa25b235f",
+      "merchant": "0xac5ab2dd4cc9dc9262ef9720a151b83cd19afdeb",
+      "customer": "0x0ad2cc154f06a44eadb0075c01e1162e0e00ae66",
+      "gross_amount": "0x4c4b40",
+      "fee_amount": "0x53fc",
+      "net_amount": "0x4bf744",
+      "fee_bps": 43,
+      "payment_tx_hash": "0xed872d340e4fb79214fa06c4d249a2d8feb0aa1d9c6f89fa3d4075f8371f7710",
+      "settlement_tx_hash": "0x6f349c203481018bf0350b9adb1781975edcb9ebe8e744887c394f69c9fda8f4",
+      "created_at": 1771334676,
+      "fee_model_notes": [
+        "Base fee: 0.28%",
+        "Small-ticket surcharge (+0.20%)",
+        "Low congestion discount (-0.05%)"
+      ]
+    }
+  ],
+  "cashouts": []
+}
